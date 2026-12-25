@@ -1,0 +1,62 @@
+{
+  "id": "gojo-void-2k",
+  "label": "无量空处 · Unlimited Void（2K 原画）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#07090d",
+    "foreground": "#f4f7fc",
+    "primary": "#2cd9ff",
+    "primaryForeground": "#031018",
+    "codeForeground": "#6eeeff",
+    "sidebar": "#04060a",
+    "card": "#0f141d",
+    "homeGlow": "#30dcff48",
+    "border": "#8ee2ff28",
+    "cardBorder": "#3ee4ff4c",
+    "link": "#4ee4ff",
+    "success": "#48eab8",
+    "warning": "#f2cc72",
+    "error": "#ff5678",
+    "sidebarStrong": "#020306",
+    "cardStrong": "#141b27",
+    "borderStrong": "#8ee2ff52",
+    "cardBorderStrong": "#4ee8ff72"
+  },
+  "syntax": {
+    "comment": "#7c889e",
+    "punctuation": "#9eb0c7",
+    "property": "#b6e0f7",
+    "deleted": "#ff5678",
+    "inserted": "#52f0c4",
+    "tag": "#ff6484",
+    "constant": "#6cb8ff",
+    "number": "#6cb8ff",
+    "string": "#6ff0cc",
+    "attrName": "#b4c8ff",
+    "builtin": "#32dcff",
+    "operator": "#89a3bd",
+    "variable": "#f0f5fc",
+    "attrValue": "#6ff0cc",
+    "keyword": "#38deff",
+    "function": "#92f2ff",
+    "className": "#ffffff",
+    "regex": "#f5c878"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gojo-ink-home-2k.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/gojo-ink-chat.jpg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chatColumn": {
+      "src": "assets/gojo-ink-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

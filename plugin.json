@@ -1,0 +1,15 @@
+{
+  "name": "agy-themes-unlimited-void",
+  "displayName": "AGY Themes · Unlimited Void",
+  "description": "「无量空处」五条悟 G 笔水墨定制主题插件：内置「24fps 原生四幕动态」与「2K 印刷级原画 + 1440×810 无损启动片头」双模式一键切换，配套水墨自适配阅读列与六眼青蓝语法高亮。",
+  "version": "2.1.0",
+  "author": "schenxi-137",
+  "homepage": "https://github.com/schenxi-137/agy-themes-unlimited-void",
+  "repository": "https://github.com/schenxi-137/agy-themes-unlimited-void",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "把「无量空处」2K 原画版的 1440×810 无损启动片头快捷方式放到桌面",
+    "帮我微调「无量空处」聊天区水墨阅读栏透明度或代码高亮配色",
+    "基于当前五条悟水墨风格，再扩展一套浅色和纸版本的主题卡"
+  ]
+}
